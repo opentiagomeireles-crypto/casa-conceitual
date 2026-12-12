@@ -1,15 +1,15 @@
 backend:
   name: github
-  repo: repo: opentiagomeireles-crypto/casa-conceitual # Troque pelo seu usuário e nome do repo
+  repo: opentiagomeireles-crypto/casa-conceitual
   branch: main
 
-media_folder: "imagens" # Onde as fotos enviadas pelo painel serão salvas
+media_folder: "imagens"
 public_folder: "/imagens"
 
 collections:
   - name: "produtos"
     label: "Produtos"
-    folder: "produtos" # Onde os arquivos de dados dos produtos serão salvos
+    folder: "produtos"
     create: true
     fields:
       - { label: "Nome", name: "title", widget: "string" }
