@@ -1,0 +1,17 @@
+backend:
+  name: github
+  repo: SEU_USUARIO_GITHUB/casa-conceitual # Troque pelo seu usuário e nome do repo
+  branch: main
+
+media_folder: "imagens" # Onde as fotos enviadas pelo painel serão salvas
+public_folder: "/imagens"
+
+collections:
+  - name: "produtos"
+    label: "Produtos"
+    folder: "produtos" # Onde os arquivos de dados dos produtos serão salvos
+    create: true
+    fields:
+      - { label: "Nome", name: "title", widget: "string" }
+      - { label: "Preço", name: "price", widget: "string" }
+      - { label: "Condição", name: "condition", widget: "select", options: ["novo", "seminovo", "restaurado", "autoral", "unica"] }
