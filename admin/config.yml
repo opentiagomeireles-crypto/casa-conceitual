@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: opentiagomeireles-crypto # Troque pelo seu usuário e nome do repo
+  repo: repo: opentiagomeireles-crypto/casa-conceitual # Troque pelo seu usuário e nome do repo
   branch: main
 
 media_folder: "imagens" # Onde as fotos enviadas pelo painel serão salvas
